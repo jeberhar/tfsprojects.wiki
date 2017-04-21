@@ -18,7 +18,7 @@ If no collection names are known use all-collections and a list of collections o
 
 TFS port is 8080 by default, if this value gives an error contact your TFS admin for your port number.
 
-TFS 2005 Users MUST use version 1.0 of TFS Projects, which is available at http://tfsprojects.codeplex.com
-	For email list generation, TFS 2005 users must use TFS Users, which is available at http://tfsusers.codeplex.com
+TFS 2005 Users MUST use version 1.0 of TFS Projects, which is available at https://github.com/jeberhar/tfsprojects/tree/master/Previous%20Versions/1.0
+	For email list generation, TFS 2005 users must use TFS Users, which is available at https://github.com/jeberhar/tfsusers
 
 TFS Projects 2.1 by Jay Eberhard Copyright 2017.
